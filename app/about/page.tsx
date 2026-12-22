@@ -146,6 +146,51 @@ export default function AboutPage() {
         </Container>
       </section>
 
+      <section className="bg-[#f4efe6] py-16 md:py-24">
+        <Container>
+          <SectionHeading
+            eyebrow="Leadership team"
+            title="A multidisciplinary team bringing sustainability, technology, business, and marketing expertise together."
+            description="Sustira combines environmental sustainability, enterprise technology, artificial intelligence, marketing, and renewable energy experience to create practical learning opportunities."
+          />
+
+          <div className="mt-10 grid gap-6 md:grid-cols-2">
+            <div className="rounded-[28px] border border-[#e7e0d4] bg-white p-6">
+              <h3 className="text-xl font-semibold text-[#1f1f1a]">
+                N. V. N. Deepthi
+              </h3>
+
+              <p className="mt-2 text-sm font-medium uppercase tracking-[0.12em] text-[#2f6b45]">
+                Founder
+              </p>
+
+              <p className="mt-4 text-sm leading-7 text-[#5f5b53]">
+                Environmental Sustainability and EHS professional with 16+
+                years of experience in sustainability programs, SAP EHS/EHSM,
+                environmental compliance, circular economy initiatives, and
+                community development.
+              </p>
+            </div>
+
+            <div className="rounded-[28px] border border-[#e7e0d4] bg-white p-6">
+              <h3 className="text-xl font-semibold text-[#1f1f1a]">
+                Joseph Mangam
+              </h3>
+
+              <p className="mt-2 text-sm font-medium uppercase tracking-[0.12em] text-[#2f6b45]">
+                Marketing Director
+              </p>
+
+              <p className="mt-4 text-sm leading-7 text-[#5f5b53]">
+                B.A. English graduate with 9+ years of experience in marketing,
+                sales, customer engagement, and renewable energy sectors,
+                including solar energy business outreach and market development.
+              </p>
+            </div>
+          </div>
+        </Container>
+      </section>
+
       <section className="py-16 md:py-24">
         <Container>
           <SectionHeading
