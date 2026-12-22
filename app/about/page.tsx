@@ -71,7 +71,9 @@ export default function AboutPage() {
                     <strong className="text-[#1f1f1a]">
                       B.Tech Chemical Engineering
                     </strong>{" "}
-                    — JNTU-affiliated institution.
+                    — Padmasri Dr. B. V. Raju Institute of Technology (BVRIT) is
+                    an autonomous engineering college in Narsapur (Medak district),
+                    Telangana, affiliated with JNTUH and established in 1997.
                   </p>
                 </div>
 
@@ -170,7 +172,9 @@ export default function AboutPage() {
                   <strong className="text-[#1f1f1a]">
                     B.Tech Chemical Engineering
                   </strong>{" "}
-                  — JNTU-affiliated institution.
+                  — Padmasri Dr. B. V. Raju Institute of Technology (BVRIT) is
+                  an autonomous engineering college in Narsapur (Medak district),
+                  Telangana, affiliated with JNTUH and established in 1997.
                 </p>
 
                 <p>
