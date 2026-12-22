@@ -174,15 +174,15 @@ export default function AboutPage() {
 
             <div className="rounded-[28px] border border-[#e7e0d4] bg-white p-6">
               <h3 className="text-xl font-semibold text-[#1f1f1a]">
-                Joseph Mangam
+                Joseph Paul Mangam
               </h3>
 
               <p className="mt-2 text-sm font-medium uppercase tracking-[0.12em] text-[#2f6b45]">
-                Marketing Director
+                Co-Founder
               </p>
 
               <p className="mt-4 text-sm leading-7 text-[#5f5b53]">
-                B.A. English graduate with 9+ years of experience in marketing,
+                B.A. English graduate with 10 years of experience in marketing,
                 sales, customer engagement, and renewable energy sectors,
                 including solar energy business outreach and market development.
               </p>
